@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan | SquishLab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">SquishLab</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="about.html">Tentang</a></li>
+        <li><a href="produk.html">Produk</a></li>
+        <li><a href="founder.html">Founder</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+        <li><a href="pesan.html">Pesan</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" style="padding: 3rem 2rem;">
+    <h1>Formulir Pemesanan</h1>
+    <p>Lengkapi data di bawah ini untuk melakukan pemesanan. Kami memastikan proses yang nyaman, transparan, dan profesional—agar squishy pilihan Anda segera sampai dengan aman.</p>
+    <a href="produk.html" class="btn">Lihat Katalog</a>
+  </section>
+
+  <section>
+    <h2>Data Pemesan</h2>
+    <form action="#" method="post">
+      <input type="text" name="nama" placeholder="Nama lengkap" required>
+      <input type="email" name="email" placeholder="Email aktif" required>
+      <input type="tel" name="telepon" placeholder="Nomor telepon/WhatsApp" required>
+      <textarea name="alamat" rows="3" placeholder="Alamat lengkap (RT/RW, Kecamatan, Kota, Kode Pos)" required></textarea>
+
+      <h2>Detail Produk</h2>
+      <select name="produk" required>
+        <option value="">Pilih produk</option>
+        <option value="donat">Squishy Donat</option>
+        <option value="panda">Squishy Panda</option>
+        <option value="unicorn">Squishy Unicorn</option>
+      </select>
+
+      <select name="varian" required>
+        <option value="">Pilih varian/warna</option>
+        <option value="pastel-pink">Pastel Pink</option>
+        <option value="mint">Mint</option>
+        <option value="lavender">Lavender</option>
+      </select>
+
+      <input type="number" name="jumlah" min="1" max="20" value="1" placeholder="Jumlah" required>
+      <textarea name="catatan" rows="3" placeholder="Catatan khusus (opsional, misal: kartu ucapan, pengemasan hadiah)"></textarea>
+
+      <h2>Pengiriman & Pembayaran</h2>
+      <select name="pengiriman" required>
+        <option value="">Metode pengiriman</option>
+        <option value="reg">Reguler</option>
+        <option value="yes">Yakin Esok Sampai (YES)</option>
+        <option value="pickup">Ambil di toko (pickup)</option>
+      </select>
+
+      <select name="pembayaran" required>
+        <option value="">Metode pembayaran</option>
+        <option value="transfer">Transfer Bank</option>
+        <option value="ewallet">E-Wallet</option>
+        <option value="cod">COD (Bayar di tempat, wilayah tertentu)</option>
+      </select>
+
+      <label style="display:flex; align-items:center; gap:0.6rem;">
+        <input type="checkbox" name="konfirmasi" required>
+        <span>Saya menyetujui syarat dan ketentuan pemesanan SquishLab.</span>
+      </label>
+
+      <button type="submit">Kirim Pesanan</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Ringkasan & Kebijakan</h2>
+    <p>Setelah formulir dikirim, tim kami akan mengkonfirmasi pesanan melalui email/WhatsApp. Pembayaran yang berhasil akan diproses maksimal 1×24 jam pada hari kerja. Pengiriman mengikuti jadwal ekspedisi yang Anda pilih.</p>
+    <p>Untuk pengalaman terbaik, kami melakukan quality check sebelum pengemasan. Jika ada kendala, silakan hubungi kami melalui halaman kontak. Kepuasan Anda adalah prioritas kami.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 SquishLab. Semua Hak Dilindungi. Dibuat bersama ChatGPT</p>
+  </footer>
+</body>
+</html>
